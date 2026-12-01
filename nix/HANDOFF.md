@@ -1,7 +1,7 @@
 # Packaging Nyx Desktop Widgets for NyxOS
 
 For the session working on `nyx-packages` and `nyxos`. Nyx Desktop Widgets is pushed
-at `nyxos-project/nyx-desktop-widgets`; its build was tested on Arch, not yet under
+at `design-nexus/nyx-desktop-widgets`; its build was tested on Arch, not yet under
 Nix. Its plugin crates come from nyx-core (4378e24) and nyx-design (40db521), and
 the backend's nyx-ui-link from nyx-core (afae3bb), as git dependencies. It needs nyx-bar at a6d951d or later, whose first-party plugins carry the
 desktop parts (clock, weather, stats, media), and Nyx Weather at cb463ed or later for
@@ -16,7 +16,7 @@ NyxOS runs the Quickshell interface (Nyx Shell handoff 03): the package starts
 package) loads. The GTK host's unit is installed but not started; it and the backend
 both own `io.github.design_nexus.nyx.DesktopWidgets`, so only one runs.
 
-1. `flake.nix` inputs: `nyx-desktop-widgets = { url = "github:nyxos-project/nyx-desktop-widgets"; flake = false; };`
+1. `flake.nix` inputs: `nyx-desktop-widgets = { url = "github:design-nexus/nyx-desktop-widgets"; flake = false; };`
 2. Copy [nyx-desktop-widgets.nix](nyx-desktop-widgets.nix) to
    `pkgs/nyx-desktop-widgets.nix` and add `"nyx-desktop-widgets"` to the `fromSource`
    list in `pkgs/default.nix`.

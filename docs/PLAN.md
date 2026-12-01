@@ -17,7 +17,7 @@ The plan moved here from `nyx/docs/desktop/`. It builds on:
 - Instead of `widget_open` and `resize`, `hello` carries a `widgets` list and a
   `widgets` message repeats it whenever one is added, removed, moved or resized. One
   idempotent message is simpler for scripts, and interval plugins get it in `hello`.
-- The repo is `nyxos-project/nyx-desktop-widgets`, and NyxOS packages it; it isn't in
+- The repo is `design-nexus/nyx-desktop-widgets`, and NyxOS packages it; it isn't in
   `suite.toml` or Omarchy's `hypr/nyx.lua`.
 - Headless outputs are skipped unless `--only` names one.
 - A monitor whose widgets are all hidden has no surface at all (an empty one is

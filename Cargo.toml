@@ -6,7 +6,7 @@ members = ["crates/nyx-desktop-widgets-core", "apps/desktop-widgets", "apps/desk
 edition = "2024"
 license = "MIT"
 authors = ["Ken Smith"]
-repository = "https://github.com/nyxos-project/nyx-desktop-widgets"
+repository = "https://github.com/design-nexus/nyx-desktop-widgets"
 
 [workspace.dependencies]
 async-channel = "2"
